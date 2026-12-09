@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "godaddyv3-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "personalAccessToken",
+        "valueType": "secret",
+        "labelKey": "plugin.godaddyv3-dns.access.personalAccessToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

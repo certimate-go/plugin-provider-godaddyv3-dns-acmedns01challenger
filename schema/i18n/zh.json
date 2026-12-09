@@ -1,0 +1,6 @@
+{
+  "plugin.godaddyv3-dns.name": "Go Daddy v3",
+  "plugin.godaddyv3-dns.description": "通过 Go Daddy v3 完成 ACME DNS-01 验证。",
+  "plugin.godaddyv3-dns.access.personalAccessToken": "个人 访问 令牌",
+  "plugin.godaddyv3-dns.config.httpTimeout": "HTTP 超时"
+}

@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "godaddyv3-dns",
+  "access_provider_type": "godaddyv3-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "godaddyv3-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.godaddyv3-dns.name",
+  "description": "ACME DNS-01 via Go Daddy v3."
+}

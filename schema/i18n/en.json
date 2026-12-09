@@ -1,0 +1,6 @@
+{
+  "plugin.godaddyv3-dns.name": "Go Daddy v3",
+  "plugin.godaddyv3-dns.description": "ACME DNS-01 via Go Daddy v3.",
+  "plugin.godaddyv3-dns.access.personalAccessToken": "Personal Access Token (PAT)",
+  "plugin.godaddyv3-dns.config.httpTimeout": "API request timeout in seconds"
+}
